@@ -439,12 +439,12 @@ env.close()
 
 
 ### Average Reward
-
-<img width="850" height="78" alt="image" src="https://github.com/user-attachments/assets/32deabb2-c47f-402d-bb87-bcee40e39e1e" />
+<img width="537" height="105" alt="image" src="https://github.com/user-attachments/assets/77b51709-6f13-4cff-b803-9a2c6c04657d" />
 
 
 ### Plot Learning Curve:
-<img width="925" height="431" alt="image" src="https://github.com/user-attachments/assets/4ff12b3f-af0e-4591-865e-7f46b9ab406d" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/441a5ec2-a37a-489f-b5aa-0020066e7eb0" />
+
 
 
 ---
